@@ -73,7 +73,7 @@
   async function loadGames() {
     let source = window.BILKOD_YEDEK_OYUNLAR || [];
     try {
-      const response = await fetch('oyunlar.json?v=20261220', { cache: 'no-store' });
+      const response = await fetch('oyunlar.json?v=20261220b', { cache: 'no-store' });
       if (!response.ok) throw new Error('Liste alinamadi');
       const json = await response.json(); if (!Array.isArray(json.games)) throw new Error('Liste hatali');
       source = json.games;

@@ -455,58 +455,6 @@
       "addedAt": "2026-12-20",
       "isNew": false,
       "published": true
-    },
-    {
-      "id": "muzikalet",
-      "title": "Nota Oyun Atölyesi",
-      "description": "Müzik aletlerini tanı ve eşleştir.",
-      "category": "Müzik ve Ses",
-      "icon": "🎻",
-      "ageGroups": [],
-      "url": "https://bilfen-bilkod.github.io/muzikalet/",
-      "cover": "assets/covers/yeni-oyun.svg",
-      "addedAt": "2026-12-20",
-      "isNew": false,
-      "published": true
-    },
-    {
-      "id": "dunyam--canlilarla-paylasiyorum",
-      "title": "Dünyamı Canlılarla Paylaşıyorum",
-      "description": "Makey Makey piyanosuyla sesleri keşfet.",
-      "category": "Müzik ve Ses",
-      "icon": "🎹",
-      "ageGroups": [],
-      "url": "https://bilfen-bilkod.github.io/dunyam--canlilarla-paylasiyorum/",
-      "cover": "assets/covers/yeni-oyun.svg",
-      "addedAt": "2026-12-20",
-      "isNew": false,
-      "published": true
-    },
-    {
-      "id": "manifestle",
-      "title": "Bilkodi ile Manifestle",
-      "description": "Bir yıldız seç, hayalini sınıfınla paylaş.",
-      "category": "Sınıf Etkinlikleri",
-      "icon": "🌟",
-      "ageGroups": [],
-      "url": "https://bilfen-bilkod.github.io/manifestle/",
-      "cover": "assets/covers/yeni-oyun.svg",
-      "addedAt": "2026-12-20",
-      "isNew": false,
-      "published": true
-    },
-    {
-      "id": "tenefus-kurtaran",
-      "title": "Teneffüs Kurtaran",
-      "description": "Öğretmenler için kısa sınıf etkinlikleri seç.",
-      "category": "Sınıf Etkinlikleri",
-      "icon": "🎒",
-      "ageGroups": [],
-      "url": "https://bilfen-bilkod.github.io/tenefus-kurtaran/",
-      "cover": "assets/covers/yeni-oyun.svg",
-      "addedAt": "2026-12-20",
-      "isNew": false,
-      "published": true
     }
   ]
 }
