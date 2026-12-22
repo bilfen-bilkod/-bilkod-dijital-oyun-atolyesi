@@ -1,5 +1,18 @@
 window.BILKOD_YEDEK_OYUNLAR = [
   {
+    "id": "bilfen-astronutu",
+    "title": "Bilfen Astronotu Uzayda",
+    "description": "Astronotu birleştir, yapbozu çöz ve 8 gezegeni sırayla keşfet.",
+    "category": "Yapboz ve Dikkat",
+    "icon": "🧑‍🚀",
+    "ageGroups": [],
+    "url": "https://bilfen-bilkod.github.io/bilfen-astronutu/",
+    "cover": "assets/covers/yeni-oyun.svg",
+    "addedAt": "2026-12-22",
+    "isNew": true,
+    "published": true
+  },
+  {
     "id": "Bilkodi-Ekspresi",
     "title": "Bilkodi Ekspresi",
     "description": "Kameranın karşısına geç, treni hedeflere ulaştır.",
@@ -35,7 +48,7 @@ window.BILKOD_YEDEK_OYUNLAR = [
     "url": "https://bilfen-bilkod.github.io/dinazor-macerasi/",
     "cover": "assets/covers/yeni-oyun.svg",
     "addedAt": "2026-12-20",
-    "isNew": true,
+    "isNew": false,
     "published": true
   },
   {
